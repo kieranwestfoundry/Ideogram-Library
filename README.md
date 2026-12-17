@@ -33,4 +33,4 @@ licence on Hugging Face first.
 - **Snapback** (on by default) restores unchanged pixels from the reference. It can partly undo
   full-frame restyles; turn it off for those.
 - **Licence:** Ideogram 4.6 Non-Commercial. Commercial use only under US$1M annual revenue
-  (incl. affiliates). Check before using on anything for Foundry.
+  (incl. affiliates). Check before using on anything.
