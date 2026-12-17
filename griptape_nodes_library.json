@@ -1,0 +1,54 @@
+{
+  "name": "ideogram_library",
+  "library_schema_version": "0.10.0",
+  "metadata": {
+    "author": "Kieran",
+    "description": "Ideogram 4.6 dev (text-to-image and instruction editing) on diffusers or MLX. Split out of a general-purpose node library so its numpy 2 / transformers / diffusers-main pins live in their own execution environment.",
+    "library_version": "0.1.0",
+    "engine_version": "0.116.0",
+    "tags": [
+      "Vibes",
+      "AI",
+      "Image"
+    ],
+    "dependencies": {
+      "pip_dependencies": [],
+      "pip_dependencies_exec": [
+        "mflux @ git+https://github.com/felix-ab/mflux@9bd12ded5edc438676453c09a48f152ed20a82b1 ; sys_platform == 'darwin' and platform_machine == 'arm64'",
+        "diffusers @ git+https://github.com/huggingface/diffusers@7db8167bea15e9ee2db2dc23d0436ddfa6f719a8",
+        "transformers>=5.18.0,<6",
+        "accelerate",
+        "opencv-python",
+        "torch",
+        "pillow",
+        "huggingface_hub"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "image": {
+        "color": "border-indigo-500",
+        "title": "Image",
+        "description": "Pixel pushing nodes",
+        "icon": "Image",
+        "group": "create"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "class_name": "Ideogram46Dev",
+      "file_path": "ideogram46/ideogram46_node.py",
+      "metadata": {
+        "category": "image",
+        "description": "Text-to-image and instruction editing with Ideogram 4.6 dev. Pick ideogram-ai/Ideogram-4.6-dev (diffusers) or a VisualInference MLX build (Apple Silicon) in the model dropdown. The model stays loaded between runs. Non-commercial licence.",
+        "display_name": "Ideogram 4.6 Dev",
+        "icon": "Image",
+        "group": "create"
+      }
+    }
+  ],
+  "workflows": [],
+  "is_default_library": false
+}

@@ -1,0 +1,6 @@
+# Engine-built environments (recreated from griptape_nodes_library.json on load)
+.venv/
+.venv-exec/
+__pycache__/
+*.pyc
+.DS_Store
